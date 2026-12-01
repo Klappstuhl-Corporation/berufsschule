@@ -2,6 +2,9 @@ import model.Aufgabe
 import util.AufgabenUtil
 import java.util.*
 
+/**
+ * Wir geben eine Liter Anzahl und einen Preis Pro Liter an, und rechnen dann das Ergebnis.
+ */
 class Aufgabe2 : Aufgabe {
 
     var currentStep: Step = Step.LITER

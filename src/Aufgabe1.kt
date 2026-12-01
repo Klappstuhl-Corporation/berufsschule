@@ -2,6 +2,9 @@ import model.Aufgabe
 import util.AufgabenUtil
 import java.util.*
 
+/**
+ * Wir geben eine ganze Nummer, Kommarnummer und einen String an und geben diese aus.
+ */
 class Aufgabe1 : Aufgabe {
     var fullNumber: Int? = null
     var commaNumber: Float? = null

@@ -3,6 +3,9 @@ import util.AufgabenUtil
 import java.util.*
 import kotlin.math.sqrt
 
+/**
+ * Wir berechnen den Flächeninhalt, Umfang und Diagonale von einen A und B Punkt.
+ */
 class Aufgabe3 : Aufgabe {
 
     enum class Step {

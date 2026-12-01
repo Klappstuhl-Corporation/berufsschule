@@ -1,6 +1,9 @@
 import model.Aufgabe
 import java.util.*
 
+/**
+ * Wir berechnen hier den Durchschnitt von 4 angegebenen Zahlen. ((1 + 2 + 3 + 4) / 4)
+ */
 class Aufgabe4 : Aufgabe {
 
     private val list: ArrayList<Float> = ArrayList<Float>()
