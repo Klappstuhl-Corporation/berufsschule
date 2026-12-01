@@ -1,3 +1,5 @@
+import model.Aufgabe
+import util.AufgabenUtil
 import java.util.*
 
 class Aufgabe2 : Aufgabe {

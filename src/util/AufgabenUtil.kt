@@ -1,3 +1,5 @@
+package util
+
 object AufgabenUtil {
 
     fun validate(validation: Any?, errorMessage: String) {

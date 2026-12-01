@@ -1,6 +1,8 @@
+import model.Aufgabe
+import util.AufgabenUtil
 import java.util.*
 
-class Aufgabe1 {
+class Aufgabe1 : Aufgabe {
     var fullNumber: Int? = null
     var commaNumber: Float? = null
     var stringInput: String? = null
@@ -11,10 +13,9 @@ class Aufgabe1 {
         STRING;
     }
 
-
     var currentStep: Step = Step.INT
 
-    fun start() {
+    override fun start() {
         val scanner = Scanner(System.`in`)
 
         println(promptText())
@@ -25,14 +26,14 @@ class Aufgabe1 {
             when (currentStep) {
                 Step.INT -> {
                     val intVal = line.toIntOrNull()
-                    handleError(intVal, "Fehler: Die Zahl die du eingegeben hast, ist kein Integer.")
+                    AufgabenUtil.validate(intVal, "Fehler: Die Zahl die du eingegeben hast, ist kein Integer.")
                     fullNumber = intVal
                     triggerNextStep(Step.FLOAT)
                 }
 
                 Step.FLOAT -> {
                     val floatVal = line.toFloatOrNull()
-                    handleError(floatVal, "Fehler: Die Zahl die du eingeben hast, ist keine Kommazahl.")
+                    AufgabenUtil.validate(floatVal, "Fehler: Die Zahl die du eingeben hast, ist keine Kommazahl.")
                     commaNumber = floatVal
                     triggerNextStep(Step.STRING)
                 }
@@ -47,13 +48,6 @@ class Aufgabe1 {
                     break
                 }
             }
-        }
-
-    }
-
-    fun handleError(validation: Any?, message: String) {
-        if (validation == null) {
-            throw IllegalArgumentException(message)
         }
     }
 
