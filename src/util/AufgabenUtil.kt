@@ -8,4 +8,10 @@ object AufgabenUtil {
         }
     }
 
+    fun validate(validation: Boolean, errorMessage: String) {
+        if (!validation) {
+            throw IllegalStateException(errorMessage)
+        }
+    }
+
 }
