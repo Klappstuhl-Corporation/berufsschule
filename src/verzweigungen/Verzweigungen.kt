@@ -6,7 +6,7 @@ import java.util.*
 
 class Verzweigungen : Aufgabe {
 
-    val list = listOf<Page>(CompareTwoNumbersPage(this), CompareThreeNumbersPage(this))
+    val list = listOf<Page>(CompareTwoNumbersPage(this), CompareThreeNumbersPage(this), CompareFourNumbersPage(this))
 
     fun backToHome() {
         openedPage = null
